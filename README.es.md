@@ -59,6 +59,9 @@ mínimo y desactivar los Extras; después del diálogo se pueden volver a subir.
 ## Próximamente
 
 - Corrección para pantallas panorámicas.
+- Un ajuste del **campo de visión (FOV)** de la cámara, como el de
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): útil en pantallas panorámicas, donde la vista puede
+  sentirse demasiado cerrada.
 
 ## Versiones de las tiendas
 

@@ -59,6 +59,8 @@ Effects to their lowest and turn off the Extras; after the dialogue you can rais
 ## Coming later
 
 - A fix for wide screens.
+- A **camera field-of-view (FOV)** setting, like the one in
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): useful on wide screens, where the view can feel too tight.
 
 ## Store versions
 
