@@ -40,6 +40,22 @@ the same limiter rule, dropped to 30 fps while loading. The second fix above rem
 
 Tested at 120 fps: the transitions between areas are smooth.
 
+## Known issues (not fixed)
+
+### Softlock after a dialogue in the first level
+
+In the first level, at the top of the building, when you go for the second part of the wrecking-ball plans, a
+character asks you to get the workers off their coffee break. Sometimes, when that dialogue ends, the game locks up:
+the camera stays on the character, nothing can be done and the game has to be closed. It is described in
+[this Steam thread](https://steamcommunity.com/app/267530/discussions/0/3386168507499972175/), and it also happens on console (Xbox 360).
+
+We tried to reproduce it in order to fix it, with and without the mod, at 120 Hz, but it did not happen again, so
+what causes it is still unknown (it may depend on the resolution, the frame rate or just timing). This mod does
+**not** fix it.
+
+If it happens to you, the workaround from the thread is: right before that dialogue, pause the game, set Video and
+Effects to their lowest and turn off the Extras; after the dialogue you can raise them again.
+
 ## Coming later
 
 - A fix for wide screens.

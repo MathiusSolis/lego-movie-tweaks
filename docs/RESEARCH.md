@@ -119,3 +119,13 @@ logged on its own. Both patches are controlled by `FixStutter` in `LegoMovieTwea
 In the 50 ms that were left after the first patch, part of the time was a message handler (`0x823E..0x824180`) that,
 for one event type, walks the level's whole entity list (`[edi+0x5C]`, `next = +0x24`) comparing ids. It no longer
 matters after the limiter fix, but it is a possible source of CPU spikes in busy levels.
+
+## 7. Softlock after the coffee-break dialogue (not fixed)
+
+[Steam thread](https://steamcommunity.com/app/267530/discussions/0/3386168507499972175/): in the first level, after the dialogue where a character asks the player to get the workers
+off their coffee break, the camera stays on him and the game no longer responds (also reported on Xbox 360; the
+workaround in the thread is to lower Video/Effects and turn off Extras right before the dialogue). It happened once
+to the tester on Windows. On Linux at 120 Hz it could not be reproduced, neither with both patches nor with the
+original game (no mod files, unmodified exe). The likely shape is a script waiting for an event that it misses
+because of timing, but without a reproduction nothing was confirmed. If it can be reproduced, the game should be left
+frozen so the main thread and the script state can be inspected.

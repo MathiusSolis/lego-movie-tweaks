@@ -40,6 +40,22 @@ del limitador, caía a 30 FPS durante la carga. Con la segunda corrección de ar
 
 Probado a 120 FPS: las transiciones entre zonas son fluidas.
 
+## Problemas conocidos (no corregidos)
+
+### Bloqueo tras un diálogo en el primer nivel
+
+En el primer nivel, arriba del edificio, cuando vas a buscar la segunda parte del plano de la bola de demolición, un
+personaje te pide que saques a los obreros de su descanso para el café. A veces, al terminar ese diálogo, el juego se
+queda bloqueado: la cámara se fija en el personaje, no se puede hacer nada y hay que cerrar el juego. Está descrito
+en [este hilo de Steam](https://steamcommunity.com/app/267530/discussions/0/3386168507499972175/), y también ocurre en consola (Xbox 360).
+
+Intentamos reproducirlo para corregirlo, con y sin el mod, a 120 Hz, pero no volvió a ocurrir, así que todavía no se
+sabe qué lo provoca (quizás depende de la resolución, de la tasa de fotogramas o simplemente de los tiempos). Este mod
+**no** lo corrige.
+
+Si te pasa, la solución temporal del hilo es: justo antes de ese diálogo, pausar el juego, poner Video y Efectos al
+mínimo y desactivar los Extras; después del diálogo se pueden volver a subir.
+
 ## Próximamente
 
 - Corrección para pantallas panorámicas.
