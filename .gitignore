@@ -1,0 +1,6 @@
+LegoMovieTweaks.asi
+LegoMovieTweaks.log
+LegoMovieTweaks-cache/
+build/
+dist/
+*.exe
