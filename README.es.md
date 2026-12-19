@@ -27,18 +27,19 @@ se vuelve a esconder. Justo en ese momento el juego daba un tirón fuerte. Habí
    Eso son 100-200 ms de CPU de una sola vez. El mod se salta esos pasos intermedios: el propio juego, justo después,
    ya deja la animación en su estado final, así que el dispositivo se ve y funciona igual.
 2. **El limitador de FPS bajaba a 30 mientras cargaba.** El limitador del juego, mientras se está cargando algo,
-   cambia su objetivo a 60 FPS, y en la práctica a 30. Al aparecer el dispositivo se carga contenido, así que a 120
-   FPS el juego caía de golpe a 30. El mod hace que el limitador ya no cambie su objetivo durante las cargas. La carga
-   sigue igual; solo que el juego ya no se frena mientras tanto.
+   cambia su objetivo a 60 FPS, y en la práctica a 30. Al aparecer el dispositivo se carga contenido, así que el juego
+   caía de golpe a 30. Mientras más alta sea tu tasa de FPS, más se nota esa caída. El mod hace que el limitador ya no
+   cambie su objetivo durante las cargas. La carga sigue igual; solo que el juego ya no se frena mientras tanto.
 
-Probado a 120 FPS: sin tirones, completamente fluido, y el dispositivo sube, baja y se puede usar con normalidad.
+Ninguna de las dos correcciones depende de la tasa de FPS: deberían funcionar igual a cualquiera que el juego soporte.
+Se probaron a 120 FPS: sin tirones, completamente fluido, y el dispositivo sube, baja y se puede usar con normalidad.
 
 ### Tirones al cambiar de zona dentro de un nivel
 
 Al pasar de una sección del nivel a la siguiente, el juego carga la zona nueva en segundo plano y, por la misma regla
 del limitador, caía a 30 FPS durante la carga. Con la segunda corrección de arriba esos tirones también desaparecen.
 
-Probado a 120 FPS: las transiciones entre zonas son fluidas.
+También se probó a 120 FPS: las transiciones entre zonas son fluidas.
 
 ## Problemas conocidos (no corregidos)
 

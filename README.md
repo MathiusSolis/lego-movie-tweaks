@@ -27,18 +27,19 @@ again when you walk away. Right at that moment the game hitched hard. There were
    100-200 ms of CPU in one go. The mod skips those in-between steps: right after them the game itself already puts
    the animation in its end state, so the device looks and works the same.
 2. **The frame limiter dropped to 30 while loading.** While something is loading, the game's limiter switches its
-   target to 60 fps, and in practice to 30. Content loads when the device appears, so at 120 fps the game suddenly fell
-   to 30. The mod makes the limiter keep its target while loading. Loading works just the same; the game simply no
-   longer slows down meanwhile.
+   target to 60 fps, and in practice to 30. Content loads when the device appears, so the game suddenly fell to 30.
+   The higher your frame rate, the more you notice that drop. The mod makes the limiter keep its target while loading.
+   Loading works just the same; the game simply no longer slows down meanwhile.
 
-Tested at 120 fps: no hitches, completely smooth, and the device rises, hides and can be used as normal.
+Neither fix depends on the frame rate: they should work just the same at any rate the game supports. They were tested
+at 120 fps: no hitches, completely smooth, and the device rises, hides and can be used as normal.
 
 ### Hitches when changing areas within a level
 
 When you move from one section of a level to the next, the game loads the new area in the background and, because of
 the same limiter rule, dropped to 30 fps while loading. The second fix above removes these hitches too.
 
-Tested at 120 fps: the transitions between areas are smooth.
+This was also tested at 120 fps: the transitions between areas are smooth.
 
 ## Known issues (not fixed)
 
