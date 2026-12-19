@@ -17,7 +17,17 @@ Es el comienzo del mod: más adelante se sumarán otras mejoras, como la correcc
 
 ## Qué corrige
 
-### Tirones con los dispositivos de construcción
+### Tirones (stuttering)
+
+> [!NOTE]
+> **Los tirones no tienen que ver con la tasa de FPS en sí**, sino con cómo trabaja el juego por dentro: hace
+> demasiado trabajo de una sola vez, y su limitador de FPS baja el objetivo mientras se carga algo. Eso es lo que
+> corrige el mod. Juegues a 60, a 200 o a 400 FPS, ocurren igual; solo que mientras más alta es la tasa, más se notan.
+>
+> Probado entre 60 y 120 FPS. A tasas mayores debería funcionar igual, siempre que el juego las soporte: no conocemos
+> un límite documentado, y si alguna tasa muy alta da problemas, dependerá del juego y no de esta corrección.
+
+#### Tirones con los dispositivos de construcción
 
 Al acercarte a una zona de construcción, el dispositivo sale del suelo para que puedas entrar a armar, y al alejarte
 se vuelve a esconder. Justo en ese momento el juego daba un tirón fuerte. Había dos causas, y el mod corrige las dos:
@@ -31,10 +41,9 @@ se vuelve a esconder. Justo en ese momento el juego daba un tirón fuerte. Habí
    caía de golpe a 30. Mientras más alta sea tu tasa de FPS, más se nota esa caída. El mod hace que el limitador ya no
    cambie su objetivo durante las cargas. La carga sigue igual; solo que el juego ya no se frena mientras tanto.
 
-Ninguna de las dos correcciones depende de la tasa de FPS: deberían funcionar igual a cualquiera que el juego soporte.
-Se probaron a 120 FPS: sin tirones, completamente fluido, y el dispositivo sube, baja y se puede usar con normalidad.
+Probado a 120 FPS: sin tirones, completamente fluido, y el dispositivo sube, baja y se puede usar con normalidad.
 
-### Tirones al cambiar de zona dentro de un nivel
+#### Tirones al cambiar de zona dentro de un nivel
 
 Al pasar de una sección del nivel a la siguiente, el juego carga la zona nueva en segundo plano y, por la misma regla
 del limitador, caía a 30 FPS durante la carga. Con la segunda corrección de arriba esos tirones también desaparecen.

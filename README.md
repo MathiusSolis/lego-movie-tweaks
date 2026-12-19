@@ -17,7 +17,18 @@ This is where the mod starts: more improvements will follow, such as a fix for w
 
 ## What it fixes
 
-### Hitches with build devices
+### Stuttering
+
+> [!NOTE]
+> **The hitches have nothing to do with the frame rate itself**, but with how the game works inside: it does too much
+> work in one go, and its frame limiter lowers its target while something loads. That is what the mod fixes. Whether
+> you play at 60, 200 or 400 fps, they happen just the same; only that the higher the rate, the more you notice them.
+>
+> Tested between 60 and 120 fps. At higher rates it should work just the same, as long as the game supports them: we
+> know of no documented limit, and if some very high rate causes problems, that will depend on the game and not on
+> this fix.
+
+#### Hitches with build devices
 
 When you get close to a build spot, the device rises out of the ground so you can step in and build, and it hides
 again when you walk away. Right at that moment the game hitched hard. There were two causes, and the mod fixes both:
@@ -31,10 +42,9 @@ again when you walk away. Right at that moment the game hitched hard. There were
    The higher your frame rate, the more you notice that drop. The mod makes the limiter keep its target while loading.
    Loading works just the same; the game simply no longer slows down meanwhile.
 
-Neither fix depends on the frame rate: they should work just the same at any rate the game supports. They were tested
-at 120 fps: no hitches, completely smooth, and the device rises, hides and can be used as normal.
+Tested at 120 fps: no hitches, completely smooth, and the device rises, hides and can be used as normal.
 
-### Hitches when changing areas within a level
+#### Hitches when changing areas within a level
 
 When you move from one section of a level to the next, the game loads the new area in the background and, because of
 the same limiter rule, dropped to 30 fps while loading. The second fix above removes these hitches too.
